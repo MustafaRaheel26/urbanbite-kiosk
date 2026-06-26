@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-orange: #ff5e14;
+  --color-brand-yellow: #ffc300;
+  --color-brand-navy: #0f0f1a;
+  --color-brand-card: #1c1c2e;
+}
+
+/* Hide scrollbars but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Base style resets and transitions */
+body {
+  font-family: var(--font-sans);
+  background-color: #171717; /* Dark outer background */
+}
+
+/* Custom glow borders and shadows */
+.glow-orange {
+  box-shadow: 0 0 15px rgba(255, 94, 20, 0.25);
+}
+
+.glow-orange-lg {
+  box-shadow: 0 0 30px rgba(255, 94, 20, 0.4);
+}
+
+.glow-yellow {
+  box-shadow: 0 0 15px rgba(255, 195, 0, 0.25);
+}
+
+/* Smooth continuous marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 15s linear infinite;
+}
+
+/* Custom drawing animation for checkmark */
+@keyframes drawCheck {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-draw-check {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: drawCheck 0.6s ease-out forwards 0.2s;
+}
+
+/* Tap ripple effect or tap states */
+.active-tactile:active {
+  transform: scale(0.97);
+}
+
+.hover-glow:hover {
+  transform: scale(1.03);
+  filter: brightness(1.1);
+}

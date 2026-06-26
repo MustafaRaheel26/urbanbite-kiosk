@@ -1,0 +1,6 @@
+{
+  "name": "UrbanBite Kiosk",
+  "description": "A fully functional interactive self-ordering kiosk for UrbanBite — Grill & Go fast food restaurant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
